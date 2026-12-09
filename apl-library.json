@@ -1,20 +1,20 @@
 {
-  "name": "python_octaviaclient",
-  "package": "python-octaviaclient",
-  "version": "1.0.0",
-  "title": "مكتبة python_octaviaclient — مكتبة octaviaclient للغة APL للغة APL",
-  "description": "مكتبة octaviaclient للغة APL. كلمات عربية للغة APL تلف حزمة octaviaclient.",
-  "entry": "python_octaviaclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-octaviaclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_octaviaclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_octaviaclient"
+ "name": "python_octaviaclient",
+ "package": "python-octaviaclient",
+ "version": "1.0.0",
+ "title": "مكتبة python_octaviaclient للغة APL",
+ "description": "مكتبة octaviaclient للغة APL. كلمات عربية للغة APL تلف حزمة octaviaclient.",
+ "entry": "python_octaviaclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-octaviaclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_octaviaclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_octaviaclient"
 }
